@@ -33,3 +33,7 @@ install:
       - bash deploy/uninstall.sh
 command:
   linux: .venv/bin/wake
+
+dependencies:
+  - python
+  - {name: tmux, optional: true}
