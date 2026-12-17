@@ -36,4 +36,6 @@ command:
 
 dependencies:
   - python
-  - {name: tmux, optional: true}
+  - name: tmux
+    optional: true
+    reason: counts attached tmux clients as someone present before powering off
